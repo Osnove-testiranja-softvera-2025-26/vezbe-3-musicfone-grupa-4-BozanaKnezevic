@@ -1,0 +1,16 @@
+TESTIRANJE - MusicPhone
+
+TEST 1:
+1.Testiranje prikaza izvođaca u okviru liste
+2.Ocekujemo da se u listi nalaze 20 izvođača kao i broj fanova predloženog izvođača.
+3.U textboxu Now Playing se nalazi naziv izvođača.
+
+TEST 2:
+1.Testiranje unosa teksta u Selected Artists textbox.
+2.Ocekujemo da se nativ artista upise u textbox Selected Artists.
+3.Aritisti su selektovani u okviru liste artista.
+
+TEST 3:
+1.Brisanje artista iz liste predlozenih artista.
+2.Ocekujemo da se naziv artista ukloni sa liste.
+3.Selektovan artist na listi. Klik na button clear.
